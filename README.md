@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/bytecity-logo.png" alt="ByteCity — Build, Scale, Survive" width="800">
+</p>
+
 # bytecity
 
 A new public project.
